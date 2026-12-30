@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stay Tuned</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body, html {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(255, 225, 236, 0.95), transparent 60%),
+                radial-gradient(circle at 80% 70%, rgba(255, 210, 226, 0.8), transparent 65%),
+                linear-gradient(135deg, #f3bccf 0%, #e895b2 45%, #f7d2e0 75%, #d97d9e 100%);
+            display: grid;
+            place-items: center;
+        }
+
+        /* تموجات الساتان الممتدة على كامل الشاشة */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: -30%;
+            background: repeating-linear-gradient(
+                -30deg,
+                rgba(255, 255, 255, 0.25) 0px,
+                rgba(255, 255, 255, 0.05) 45px,
+                rgba(150, 60, 92, 0.12) 90px,
+                rgba(255, 235, 242, 0.3) 140px
+            );
+            filter: blur(18px);
+            transform: rotate(-5deg);
+            pointer-events: none;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            width: 100%;
+            padding: 20px;
+        }
+
+        .title {
+            font-family: 'Alex Brush', cursive;
+            font-size: clamp(4.5rem, 16vw, 11rem);
+            line-height: 0.82;
+            font-weight: 400;
+            color: transparent;
+            background: linear-gradient(
+                180deg,
+                #fff4f7 0%,
+                #e894b2 28%,
+                #9b3e62 52%,
+                #fbd7e4 75%,
+                #b6547a 100%
+            );
+            -webkit-background-clip: text;
+            background-clip: text;
+            filter: 
+                drop-shadow(0 4px 6px rgba(255, 255, 255, 0.8))
+                drop-shadow(0 14px 22px rgba(110, 32, 60, 0.38));
+        }
+
+        .title span {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1 class="title">
+            <span>Stay</span>
+            <span>Tuned</span>
+        </h1>
+    </main>
+</body>
+</html>
